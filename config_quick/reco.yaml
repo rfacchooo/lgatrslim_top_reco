@@ -1,0 +1,30 @@
+data:
+  tagging_features: all
+  boost_jet: false
+  beam_reference: lightlike
+  two_beams: true
+  add_time_reference: true
+  mass_reg: 5e-3
+  spurion_scale: 1
+  max_particles: null
+  momentum_float64: true
+
+evaluation:
+  batchsize: 128
+  save_roc: false
+  eval_set: [train, test, val]
+
+plotting:
+  roc: false
+  score: false
+  loss: true
+  mass_spectrum: true
+
+model:
+  _target_: experiments.top_reco.wrappers.LGATrSlimWrapper
+
+defaults:
+  - default
+  - training: default
+  - model: tag_slim
+  - _self_

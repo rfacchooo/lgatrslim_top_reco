@@ -1,0 +1,13 @@
+exp_type: top_reco
+exp_name: topreco_local_debug
+
+data:
+  boost_jet: false
+  data_dir: data
+  dataset: run_140926
+
+defaults:
+  - training: top_transformer
+  - reco
+  - _self_
+
